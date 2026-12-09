@@ -1,0 +1,154 @@
+name: Research task
+description: A unit of research work for the paper (sources, law, data, coding, analysis, writing)
+title: "[Research] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for any research work on the paper. `docs/protocol.md` is the source of truth.
+        **This repo is public:** no decision text, LTSA documents, manuscript drafts, or anything about the author's own strata.
+
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase
+      description: Also add the matching `phase:*` label and milestone.
+      options:
+        - M1 Setup
+        - M2 Pilot and pre-registration
+        - M3 Data
+        - M4 Analysis
+        - M5 Comparative
+        - M6 Draft and friendly review
+        - M7 Submission
+    validations:
+      required: true
+
+  - type: dropdown
+    id: work_type
+    attributes:
+      label: Work type
+      options:
+        - Literature (finding, reading, verifying sources)
+        - Legal / statutory verification (BC or NSW)
+        - Data collection (search, sampling, indexing)
+        - Coding (applying the codebook)
+        - Analysis (statistics, code)
+        - Comparative / policy
+        - Writing
+        - Research admin (ethics, pre-registration, venue, recruiting)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: serves
+    attributes:
+      label: Serves
+      description: Which part of the study this task feeds.
+      options:
+        - label: H1 — financial focus of developer-involved decisions
+        - label: H2 — success rate of financial claims against developers
+        - label: H3 — timing within the warranty window
+        - label: H4 — developer-filed bylaw deviations
+        - label: Part C — NSW comparative and reform options
+        - label: Method / infrastructure (codebook, corpus, reproducibility)
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question or purpose
+      description: What this task finds out or produces, and why the paper needs it.
+      placeholder: "e.g. Establish whether CanLII's terms allow automated collection, because the corpus method (protocol A6) depends on it."
+    validations:
+      required: true
+
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: How the work will be done. For analysis, name the test and its assumptions; for coding, the codebook version.
+      placeholder: "e.g. Fisher's exact test, one-sided, α = 0.05; codebook v1.1"
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and data
+      description: What is used, where it comes from, and the terms that govern its use.
+      placeholder: |
+        - Source:
+        - Access / terms of use:
+        - Cost:
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: dropdown
+    id: output_location
+    attributes:
+      label: Where the output goes
+      options:
+        - Public repo (this repository)
+        - Private research folder only
+        - Both (derived data public, source material private)
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: File path(s). For private outputs, describe the file without revealing private details.
+      placeholder: "e.g. data/coded_decisions.csv; docs/results-h1-h3.md"
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How we'll know it's done and sound. Prefer checks someone else could run.
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Research integrity checks (tick before closing)
+      description: Leave unticked when opening; tick each one before the issue is closed.
+      options:
+        - label: Every reference and statute verified against the source, or marked UNVERIFIED
+        - label: Source terms of use respected (no prohibited automated collection or redistribution)
+        - label: Nothing committed that belongs in the private folder
+        - label: Exclusion rule applied (author's own strata and any strata in litigation with the author)
+        - label: Neutral language, with no claims of developer intent
+        - label: Results reproducible from committed data and code (analysis tasks)
+        - label: Any deviation from the pre-registration recorded (post-registration tasks)
+        - label: Decision log in docs/protocol.md updated if a method or scope decision changed
+        - label: AI assistance recorded in docs/ai-use-log.md
+
+  - type: input
+    id: depends
+    attributes:
+      label: Depends on / blocks
+      placeholder: "e.g. Needs #1, #6. Blocks #8."
+
+  - type: input
+    id: effort
+    attributes:
+      label: Effort (weekend days, ~6 h each)
+      placeholder: "e.g. 1.5"
+
+  - type: input
+    id: cost
+    attributes:
+      label: Cash cost (CAD)
+      description: Check against the budget table in docs/protocol.md (total cap $450). Add the `budget` label if more than $0.
+      placeholder: "$0"
