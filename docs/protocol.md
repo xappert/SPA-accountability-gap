@@ -55,7 +55,9 @@ Each H0 is "no difference," and each will be pre-registered.
 - `outcome`: upheld · partly upheld · dismissed · other
 - `amount_claimed` / `amount_awarded` (if stated)
 
-Codebook v1 is drafted by Claude and revised by the author. A second coder double-codes 20% of decisions. Report Cohen's κ.
+Codebook v1 is drafted by Claude and revised by the author. A human second coder double-codes 20% of decisions, blind. Report Cohen's κ.
+
+**Research agent (Google ADK):** screens search hits and pre-codes decisions for the author to confirm or correct. It is evaluated against the author's hand-coded pilot (recall, precision, κ) before use, frozen at a tagged version for M3, and disclosed in the methods. It is never the second coder, and the author makes every final coding decision.
 
 ### A5. Data sources and cost
 
@@ -90,7 +92,7 @@ Codebook v1 is drafted by Claude and revised by the author. A second coder doubl
 - **Competing interests:** declare (1) the author's involvement in an ongoing strata dispute and (2) the author's role as founder of NitiCodeAI.
 - **Exclusion rule:** the author's own strata, and any strata in litigation with the author, are excluded. Record this in the pre-registration.
 - **Human subjects:** public tribunal decisions and statutes only, so ethics review is most likely not required. Confirm with the target journal's policy.
-- **AI use:** keep a running log of Claude's role (literature mapping, codebook drafting, code, editing). The author verifies all citations and statistics.
+- **AI use:** keep a running log of Claude's role (literature mapping, codebook drafting, code, editing) and of every research-agent run (date, model version, task, inputs, cost). The author verifies all citations and statistics and makes all coding decisions.
 - **Naming:** name a developer only where a public decision does and it's necessary. Never characterise a named developer beyond what the decision found.
 
 ### A9. Pre-registration
@@ -185,8 +187,9 @@ Register A3–A6 on **OSF Registries** (free) before coding outcome variables.
 | LTSA bylaw documents (≤12 × ~$19.78) | ~$240 |
 | Second-coder thank-you (gift card) | $100 |
 | Journal fees (Windsor Yearbook or JPPEL subscription route) | $0 |
+| Research agent: Vertex AI / Gemini usage (billing alert at $25 and $50) | ≤ $50 |
 | Contingency (fee changes, one extra document batch) | $60 |
-| **Total** | **~$400** |
+| **Total** | **≤ $450 (at cap)** |
 
 Excluded: the Claude subscription (already paid), and conference travel (present virtually or skip).
 
@@ -208,4 +211,5 @@ Excluded: the Claude subscription (already paid), and conference travel (present
 | 2026-12-09 | Language rule: no "manipulation" or intent claims | The data can't show intent; reduces legal and reviewer risk |
 | 2026-12-09 | Primary venue changed from CJLS to the Windsor Yearbook; CJLS removed | CJLS charges APCs up to USD 3,550; the Windsor Yearbook charges no fees |
 | 2026-12-09 | Friendly review targeted for mid to late Q3 2027 | Hobby pace, weekends |
+| 2026-12-09 | No human research assistant. A Google ADK research agent screens, pre-codes and checks citations; the second coder stays human; agent usage capped at $50 | Fits weekend pace and budget; an author-built agent can't provide independent reliability |
 | 2026-12-09 | Public GitHub repo for tracking (issues) and research files; raw sources and manuscript drafts excluded | Transparency and reproducibility; protects publisher terms and blind review |

@@ -7,3 +7,4 @@ Record of AI assistance, for the journal's disclosure statement. The author veri
 | 2026-12-09 | Claude (Anthropic) | Brainstormed and stress-tested the research question; drafted protocol v0.1–v0.2; venue and budget research | Author reviewed and set scope, objective and budget |
 | 2026-12-09 | Claude (Anthropic) | Scaffolded this repository and drafted the issue backlog | Author approved before publishing |
 | 2026-12-09 | Claude (Anthropic) | Drafted detailed issue descriptions (#1–#21), the research-assistant role, and the research-task issue form | Author to review each issue |
+| 2026-12-09 | Claude (Anthropic) | Rescoped #21 from a human research assistant to a Google ADK research agent; drafted its eval plan and manual GCP setup steps | Author to review |

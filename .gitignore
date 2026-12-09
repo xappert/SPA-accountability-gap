@@ -12,3 +12,9 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Credentials (research agent)
+.env
+*.key.json
+*credentials*.json
+service-account*.json
