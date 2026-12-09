@@ -1,0 +1,14 @@
+# Raw source material: never commit (publisher terms / LTSA licence)
+data/raw/
+*.pdf
+
+# Manuscript drafts: private until after peer review
+manuscript/
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

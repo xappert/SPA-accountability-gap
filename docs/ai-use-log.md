@@ -1,0 +1,8 @@
+# AI-use log
+
+Record of AI assistance, for the journal's disclosure statement. The author verifies every citation, statistic and final sentence.
+
+| Date | Tool | Task | Author's verification |
+|---|---|---|---|
+| 2026-12-09 | Claude (Anthropic) | Brainstormed and stress-tested the research question; drafted protocol v0.1–v0.2; venue and budget research | Author reviewed and set scope, objective and budget |
+| 2026-12-09 | Claude (Anthropic) | Scaffolded this repository and drafted the issue backlog | Author approved before publishing |
