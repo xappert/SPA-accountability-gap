@@ -15,6 +15,7 @@ Estimates are first guesses. Replace them with actual hours after the pilot (#7)
 | M1 | 4 | Verify NSW provisions | 3–4 |
 | M1 | 3 | Literature map (15 key sources) | 10–12 |
 | M1 | 5 | External academic feedback | 2–3 |
+| M1 | 23 | Research assistant setup (NotebookLM + Claude), time-boxed | 4 |
 | M2 | 6 | Codebook v1 | 6–10 |
 | M2 | 7 | Pilot (30 decisions) | 8–12 |
 | M2 | 8 | Power calculation | 3–4 |
@@ -28,18 +29,18 @@ Estimates are first guesses. Replace them with actual hours after the pilot (#7)
 | M6 | 18 | Draft (~5–6k words) | 18–24 |
 | M6 | 19 | Friendly review | 6–12 |
 | M7 | 20 | Submission | 5–6 |
-| | | **Total** | **111–158** |
+| | | **Total** | **115–162** |
 
-**Available by June 30:** 28 weekends × 6 h = **168 h**. Slack at the high estimate: about 10 h, less than two weekends.
+**Available by June 30:** 28 weekends × 6 h = **168 h**. Slack at the high estimate: about 6 h, one weekend.
 
 ## Milestone dates (high estimates)
 
 | Milestone | Done by |
 |---|---|
 | M1 Setup | Sun Jan 17, 2027 |
-| M2 Pilot and pre-registration | Sun Feb 21, 2027 |
-| M3 Data | Sun Apr 4, 2027 |
-| M4 Analysis | Sun Apr 18, 2027 |
+| M2 Pilot and pre-registration | Sun Feb 28, 2027 |
+| M3 Data | Sun Apr 11, 2027 |
+| M4 Analysis | Sun Apr 25, 2027 |
 | M5 Comparative | Sun May 2, 2027 |
 | M6 Draft and friendly review | Sun Jun 13, 2027 |
 | M7 Submission | Sun Jun 20, 2027 |

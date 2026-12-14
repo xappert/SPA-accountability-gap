@@ -171,17 +171,17 @@ Register A3–A6 on **OSF Registries** (free) before coding outcome variables.
 
 ### B5. Timeline (v0.3: research note, 6 h every weekend, Sat and Sun 1–4 pm)
 
-Dates are when each milestone finishes at the **high** hour estimates (`analysis/capacity.py`). Slack to June 30 is about 10 hours, less than two weekends.
+Dates are when each milestone finishes at the **high** hour estimates (`analysis/capacity.py`). Slack to June 30 is about 6 hours, one weekend.
 
 | Milestone | Done by | Cumulative hours |
 |---|---|---|
-| M1 Setup | Sun Jan 17, 2027 | 26 |
-| M2 Pilot and pre-registration | Sun Feb 21, 2027 | 60 |
-| M3 Data | Sun Apr 4, 2027 | 96 |
-| M4 Analysis (H1–H3) | Sun Apr 18, 2027 | 108 |
-| M5 NSW comparison | Sun May 2, 2027 | 116 |
-| M6 Draft and friendly review | Sun Jun 13, 2027 | 152 |
-| M7 Submission | Sun Jun 20, 2027 (target: by Jun 30) | 158 |
+| M1 Setup | Sun Jan 17, 2027 | 30 |
+| M2 Pilot and pre-registration | Sun Feb 28, 2027 | 64 |
+| M3 Data | Sun Apr 11, 2027 | 100 |
+| M4 Analysis (H1–H3) | Sun Apr 25, 2027 | 112 |
+| M5 NSW comparison | Sun May 2, 2027 | 120 |
+| M6 Draft and friendly review | Sun Jun 13, 2027 | 156 |
+| M7 Submission | Sun Jun 20, 2027 (target: by Jun 30) | 162 |
 | Peer review and publication | H2 2027 onward | — |
 
 ### B6. Budget (CAD, cash only)
@@ -216,6 +216,7 @@ Excluded: the Claude subscription (already paid), and conference travel (present
 | 2026-12-09 | Language rule: no "manipulation" or intent claims | The data can't show intent; reduces legal and reviewer risk |
 | 2026-12-09 | Primary venue changed from CJLS to the Windsor Yearbook; CJLS removed | CJLS charges APCs up to USD 3,550; the Windsor Yearbook charges no fees |
 | 2026-12-09 | Friendly review targeted for mid to late Q3 2027 | Hobby pace, weekends |
+| 2026-12-14 | Research assistant: NotebookLM (sources) + Claude project (analysis, drafting); 4-hour time box (#23); setup guide in `docs/research-assistant.md` | Free, ready now; ADK agent stays deferred to paper #2 |
 | 2026-12-14 | Scope: research note (~5–6k words), H1–H3 on 2022–26 CRT decisions, short NSW section. Target: **submitted** by June 30, 2027; publication after peer review. Weekend blocks raised to 6 h (Sat and Sun 1–4 pm). H4, the ADK agent and LTSA spend deferred to paper #2 | Fits capacity: 111–158 h needed vs 168 h available |
 | 2026-12-14 | Author's target moved to end of H1 2027, with 4–5 h every weekend (Sat and Sun afternoons, holidays included). Capacity check (`docs/schedule.md`): full scope needs 193–278 h vs 112–140 h available by Jun 30, so scope reduction is required | Hobby capacity is the binding constraint; publication itself follows peer review and lands after submission |
 | 2026-12-09 | No human research assistant. A Google ADK research agent screens, pre-codes and checks citations; the second coder stays human; agent usage capped at $50 | Fits weekend pace and budget; an author-built agent can't provide independent reliability |
