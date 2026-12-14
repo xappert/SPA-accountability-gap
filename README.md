@@ -4,7 +4,7 @@ Research on the British Columbia *Strata Property Act* (SPA): how the Act treats
 
 **Working title:** *Owner in Name, Developer in Interest: The Strata Property Act's Accountability Gap and the Case for Reform in British Columbia*
 **Author:** Bhavesh Ratanpal (ORCID: _add iD_)
-**Status:** protocol v0.2, before pre-registration
+**Status:** protocol v0.3 (research note; target submission June 30, 2027), before pre-registration
 
 ## Repository layout
 
@@ -29,7 +29,7 @@ Action items are GitHub issues, grouped by milestone (one per research phase) an
 | H1 | CRT strata decisions involving an owner developer concern financial matters more often than other strata decisions |
 | H2 | Financial claims against owner developers are upheld at a higher rate than comparable claims in other strata decisions |
 | H3 | Developer-involved disputes concentrate in the first five years after strata plan registration |
-| H4 | Developer-filed bylaws depart from the Standard Bylaws in developer-favouring ways more often than owner-favouring ways |
+| H4 | *Deferred to a follow-up paper:* developer-filed bylaws and the Standard Bylaws |
 
 Each null hypothesis is "no difference." The hypotheses will be pre-registered on OSF before outcome coding begins.
 

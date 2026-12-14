@@ -3,7 +3,7 @@
 **Working title:** Owner in Name, Developer in Interest: The Strata Property Act's Accountability Gap and the Case for Reform in British Columbia
 **Author:** Bhavesh Ratanpal (sole author, ORCID linked)
 **Analytical support:** Claude (Anthropic). Disclosed in the AI-use statement; not an author.
-**Status:** Draft v0.2, 2026-12-09 (supersedes v0.1; changes are in the Decision log)
+**Status:** Draft v0.3, 2026-12-14: research-note scope, submission by June 30, 2027 (changes are in the Decision log)
 **Constraints:** hobby project, weekend pace; total cash budget ≤ CAD $450 from start to publication
 **Format note:** Internal planning doc. The manuscript itself will be written to the target journal's template.
 
@@ -38,13 +38,15 @@ Each H0 is "no difference," and each will be pre-registered.
 | H1 — Financial focus | BCCRT strata decisions involving an owner developer are more likely to concern financial matters than other strata decisions. Financial matters: interim budget, CRF contribution, money owed, fees, records access. | Proportion of financial-issue decisions, developer-involved vs. all others |
 | H2 — Substantiation | Financial claims against owner developers are upheld (in whole or in part) at a higher rate than comparable financial claims in other strata decisions | Claim success rate by group |
 | H3 — Timing | Developer-involved disputes concentrate in the first 5 years after the strata plan is registered, which matches the 2- and 5-year warranty windows | Building age at dispute vs. the baseline age distribution of all strata disputes |
-| H4 — Drafting | Developer-filed bylaws depart from the Standard Bylaws in developer-favouring ways more often than in owner-favouring ways | Coded deviations (developer-favouring / neutral / owner-favouring), budget-capped sample |
+| ~~H4 — Drafting~~ | **Deferred to paper #2 (v0.3).** Developer-filed bylaws depart from the Standard Bylaws in developer-favouring ways | — |
 
 **Why this design:** v0.1's predictor (developer share of unit entitlement over time) needed a title search for every lot at several dates. For a 60-lot building that's 180+ searches, which is unaffordable at hobby scale. v0.2 measures the developer's role directly from decision text, which is free.
 
 **Caution on H2:** a higher success rate suggests claims against developers have merit more often. It doesn't prove systematic non-compliance, because owners may only bring strong cases against well-resourced developers. Report it as a limitation.
 
-**Moved to paper #2 (Tier 2):** retained voting share → warranty claims, CRF, dispute counts. Revisit if funding or a collaborator appears.
+**Moved to paper #2:** H4 (bylaw drafting, needs paid LTSA documents); retained voting share → warranty claims, CRF, dispute counts; the ADK research agent.
+
+**Paper #1 format (v0.3):** a research note of about 5,000–6,000 words testing H1–H3 on CRT strata decisions from 2022–2026, with a short NSW comparison and reform options.
 
 ### A4. Coding scheme (per decision)
 
@@ -66,16 +68,17 @@ Codebook v1 is drafted by Claude and revised by the author. A human second coder
 | BCCRT strata decisions | CanLII; CRT decisions site | Free. **Check the terms of use before any automated download.** If bulk download isn't allowed, use manual keyword search plus a random sample. |
 | SPA, regulations, Standard Bylaws | BC Laws | Free |
 | NSW statutes and amendments | NSW Legislation / AustLII | Free |
-| Developer-filed bylaws (H4) | LTSA (myLTSA Enterprise via Xappert's business number) | ~$19.78/document ($17.78 + $2.00 service fee). Capped at 12 documents. Top up with bylaws quoted in decisions and bylaws owners share voluntarily. |
+| Developer-filed bylaws (H4) | LTSA | Deferred to paper #2 (v0.3); no spend in paper #1 |
 
 ### A6. Method
 
 1. **Corpus:**
+   - Window: decisions issued 2022–2026 (v0.3).
    - (a) All BCCRT strata decisions mentioning "owner developer" or "developer" (keyword search, then manual screening).
    - (b) A random comparison sample of other strata decisions from the same years. Set its size by a power calculation (Claude will compute this before pre-registration).
 2. **H1, H2:** compare proportions (chi-square or Fisher's exact test); logistic regression controlling for decision year.
 3. **H3:** compare the age distributions (Kolmogorov–Smirnov test), plus a simple histogram.
-4. **H4:** descriptive counts with a sign test for developer-favouring vs. owner-favouring deviations.
+4. **H4:** deferred to paper #2.
 5. **Reproducibility:** public GitHub repository (xappert/spa-accountability-gap) with code, codebook, data dictionary and coded data. Raw decision text, LTSA documents and manuscript drafts are excluded.
 
 ### A7. Threats to validity
@@ -166,32 +169,32 @@ Register A3–A6 on **OSF Registries** (free) before coding outcome variables.
 | Writing | Write or rewrite all final text | Outline, draft, edit |
 | Submission and reviewer responses | Own | Draft response letters for your edit |
 
-### B5. Timeline (weekends and time off)
+### B5. Timeline (v0.3: research note, 6 h every weekend, Sat and Sun 1–4 pm)
 
-| When | Milestone |
-|---|---|
-> **Under revision (2026-12-14):** the target is now the end of H1 2027. See `docs/schedule.md` for capacity and scenarios; this table will be replaced once the scope decision is made.
+Dates are when each milestone finishes at the **high** hour estimates (`analysis/capacity.py`). Slack to June 30 is about 10 hours, less than two weekends.
 
-| Dec 2026–Jan 2027 | Protocol final; check CanLII/CRT terms; literature map |
-| Feb 2027 | Codebook v1; pilot of 50 decisions; power calculation; OSF pre-registration |
-| Mar–May 2027 | Full coding; LTSA bylaw pulls (≤12); second coder |
-| Jun 2027 | Analysis |
-| Jul 2027 | NSW comparative section |
-| Aug–Sep 2027 | Full draft → friendly review (target: mid to late Q3) |
-| Oct–Nov 2027 | Revise; SSRN preprint; submit |
-| 2028 | Peer review and revisions |
+| Milestone | Done by | Cumulative hours |
+|---|---|---|
+| M1 Setup | Sun Jan 17, 2027 | 26 |
+| M2 Pilot and pre-registration | Sun Feb 21, 2027 | 60 |
+| M3 Data | Sun Apr 4, 2027 | 96 |
+| M4 Analysis (H1–H3) | Sun Apr 18, 2027 | 108 |
+| M5 NSW comparison | Sun May 2, 2027 | 116 |
+| M6 Draft and friendly review | Sun Jun 13, 2027 | 152 |
+| M7 Submission | Sun Jun 20, 2027 (target: by Jun 30) | 158 |
+| Peer review and publication | H2 2027 onward | — |
 
 ### B6. Budget (CAD, cash only)
 
 | Item | Cost |
 |---|---|
 | CanLII, CRT decisions, BC Laws, NSW legislation, OSF, SSRN, ORCID, Python, Zotero | $0 |
-| LTSA bylaw documents (≤12 × ~$19.78) | ~$240 |
+| LTSA bylaw documents | $0 (H4 deferred) |
 | Second-coder thank-you (gift card) | $100 |
 | Journal fees (Windsor Yearbook or JPPEL subscription route) | $0 |
-| Research agent: Vertex AI / Gemini usage (billing alert at $25 and $50) | ≤ $50 |
+| Research agent | $0 (deferred) |
 | Contingency (fee changes, one extra document batch) | $60 |
-| **Total** | **≤ $450 (at cap)** |
+| **Total** | **~$160** (cap $450) |
 
 Excluded: the Claude subscription (already paid), and conference travel (present virtually or skip).
 
@@ -213,6 +216,7 @@ Excluded: the Claude subscription (already paid), and conference travel (present
 | 2026-12-09 | Language rule: no "manipulation" or intent claims | The data can't show intent; reduces legal and reviewer risk |
 | 2026-12-09 | Primary venue changed from CJLS to the Windsor Yearbook; CJLS removed | CJLS charges APCs up to USD 3,550; the Windsor Yearbook charges no fees |
 | 2026-12-09 | Friendly review targeted for mid to late Q3 2027 | Hobby pace, weekends |
-| 2026-12-14 | Author's target moved to end of H1 2027, with 4–5 h every weekend (Sat and Sun afternoons, holidays included). Capacity check (`docs/schedule.md`): full scope needs 193–278 h vs 112–140 h available by Jun 30, so scope reduction is required; **scope decision pending** | Hobby capacity is the binding constraint; publication itself follows peer review and lands after submission |
+| 2026-12-14 | Scope: research note (~5–6k words), H1–H3 on 2022–26 CRT decisions, short NSW section. Target: **submitted** by June 30, 2027; publication after peer review. Weekend blocks raised to 6 h (Sat and Sun 1–4 pm). H4, the ADK agent and LTSA spend deferred to paper #2 | Fits capacity: 111–158 h needed vs 168 h available |
+| 2026-12-14 | Author's target moved to end of H1 2027, with 4–5 h every weekend (Sat and Sun afternoons, holidays included). Capacity check (`docs/schedule.md`): full scope needs 193–278 h vs 112–140 h available by Jun 30, so scope reduction is required | Hobby capacity is the binding constraint; publication itself follows peer review and lands after submission |
 | 2026-12-09 | No human research assistant. A Google ADK research agent screens, pre-codes and checks citations; the second coder stays human; agent usage capped at $50 | Fits weekend pace and budget; an author-built agent can't provide independent reliability |
 | 2026-12-09 | Public GitHub repo for tracking (issues) and research files; raw sources and manuscript drafts excluded | Transparency and reproducibility; protects publisher terms and blind review |
