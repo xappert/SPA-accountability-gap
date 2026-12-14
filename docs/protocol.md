@@ -170,6 +170,8 @@ Register A3–A6 on **OSF Registries** (free) before coding outcome variables.
 
 | When | Milestone |
 |---|---|
+> **Under revision (2026-12-14):** the target is now the end of H1 2027. See `docs/schedule.md` for capacity and scenarios; this table will be replaced once the scope decision is made.
+
 | Dec 2026–Jan 2027 | Protocol final; check CanLII/CRT terms; literature map |
 | Feb 2027 | Codebook v1; pilot of 50 decisions; power calculation; OSF pre-registration |
 | Mar–May 2027 | Full coding; LTSA bylaw pulls (≤12); second coder |
@@ -211,5 +213,6 @@ Excluded: the Claude subscription (already paid), and conference travel (present
 | 2026-12-09 | Language rule: no "manipulation" or intent claims | The data can't show intent; reduces legal and reviewer risk |
 | 2026-12-09 | Primary venue changed from CJLS to the Windsor Yearbook; CJLS removed | CJLS charges APCs up to USD 3,550; the Windsor Yearbook charges no fees |
 | 2026-12-09 | Friendly review targeted for mid to late Q3 2027 | Hobby pace, weekends |
+| 2026-12-14 | Author's target moved to end of H1 2027, with 4–5 h every weekend (Sat and Sun afternoons, holidays included). Capacity check (`docs/schedule.md`): full scope needs 193–278 h vs 112–140 h available by Jun 30, so scope reduction is required; **scope decision pending** | Hobby capacity is the binding constraint; publication itself follows peer review and lands after submission |
 | 2026-12-09 | No human research assistant. A Google ADK research agent screens, pre-codes and checks citations; the second coder stays human; agent usage capped at $50 | Fits weekend pace and budget; an author-built agent can't provide independent reliability |
 | 2026-12-09 | Public GitHub repo for tracking (issues) and research files; raw sources and manuscript drafts excluded | Transparency and reproducibility; protects publisher terms and blind review |

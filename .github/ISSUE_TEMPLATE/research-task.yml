@@ -143,8 +143,9 @@ body:
   - type: input
     id: effort
     attributes:
-      label: Effort (weekend days, ~6 h each)
-      placeholder: "e.g. 1.5"
+      label: Effort (hours)
+      description: Estimate as a range. Add the task to docs/schedule.md.
+      placeholder: "e.g. 6–8"
 
   - type: input
     id: cost
