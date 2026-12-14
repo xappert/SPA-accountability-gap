@@ -11,3 +11,4 @@ Record of AI assistance, for the journal's disclosure statement. The author veri
 | 2026-12-14 | Claude (Anthropic) | Estimated hours per issue, capacity scenarios (`analysis/capacity.py`), weekly log issue and weekend check-in setup | Author to confirm estimates after the pilot |
 | 2026-12-14 | Claude (Anthropic) | Recomputed scope and schedule for the research note (v0.3); re-dated milestones; deferred #13, #16, #21 | Author chose the scope and target |
 | 2026-12-14 | Claude (Anthropic) | Drafted the NotebookLM + Claude setup guide and issue #23; updated schedule | Author to follow the guide and verify the MCP preview |
+| 2026-12-14 | Claude (Anthropic) | Compiled candidate NotebookLM sources (law, reports, literature) with access notes; all marked UNVERIFIED | Author to verify each before relying on it |

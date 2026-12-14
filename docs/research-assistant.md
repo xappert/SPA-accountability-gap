@@ -23,18 +23,19 @@
 - Free plan limits: 50 sources per notebook, about 500,000 words or 200 MB per source. That is enough for paper #1.
 
 ### 2. Notebook 1: "SPA Paper 1 — Law" (30 min)
-Primary legal sources only.
+Primary legal sources only. **Full list with links: `docs/notebooklm-sources.md`.**
 - [ ] Strata Property Act, SBC 1998, c. 43 (BC Laws: add as a website URL, or save as PDF)
 - [ ] Strata Property Regulation, including the Standard Bylaws schedule (BC Laws)
 - [ ] Homeowner Protection Act and the home warranty regulation (BC Laws)
 - [ ] Real Estate Development Marketing Act (BC Laws)
 - [ ] NSW Strata Schemes Management Act 2015 and the Strata Schemes Management Regulation 2016 (NSW Legislation)
-- [ ] NSW Strata Legislation Amendment Act 2023 (NSW Legislation)
+- [ ] NSW Strata Legislation Amendment Act 2023 and Strata Schemes Legislation Amendment Act 2025 (NSW Legislation)
+- [ ] BC and NSW government plain-language pages (see the sources list)
 
 Name each source with a prefix, e.g. `LAW-BC-SPA`, `LAW-NSW-SSMA-2015`, so citations are easy to read.
 
 ### 3. Notebook 2: "SPA Paper 1 — Literature" (60–90 min)
-- [ ] Upload the PDFs of the 15 key sources from #3 as you find them (open-access copies, SSRN, library access).
+- [ ] Upload the candidates in `docs/notebooklm-sources.md` (about 15) as you find them (open-access copies, SSRN, library access).
 - [ ] Name each source `LIT-<FirstAuthor>-<Year>`, matching `docs/literature-map.md`.
 - [ ] Keep the PDFs themselves in the private folder (`raw-sources/literature/`), not in this repo.
 
